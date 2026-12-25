@@ -1,15 +1,9 @@
-[![make.fun](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700.svg)](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700)
-[![rank](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/Mrpotatooo-L/one-bowl-protein/rank.svg)](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700)
-[![reward](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/Mrpotatooo-L/one-bowl-protein/reward.svg)](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700)
-
-[One Bowl, Five Minutes: Best High-Protein Snack on make.fun](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700)
-
 # Fudge in Five: 45g Protein, One Bowl
 
-Greek yogurt and chocolate whey do the heavy lifting, cocoa
-makes it taste like dessert, raspberries cut the richness, and
-salted peanuts finish it like a candy bar. Stir, eat, done:
-no cooking, no blender, one bowl in the sink.
+![make.fun](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700.svg)
+![rank](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/Mrpotatooo-L/one-bowl-protein/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/Mrpotatooo-L/one-bowl-protein/reward.svg)
 
-Run it with `node main.ts`. It prints the recipe and writes it
-to `entry.txt` in the output directory. No dependencies.
+Thick yogurt meets chocolate whey and cocoa, then raspberries cut the richness while salted peanuts bring the crunch. It eats like fudge, lands at 45g of protein, and asks for nothing beyond a spoon and that same bowl.
+
+Run it with `node main.ts` — the line prints to your terminal and is saved as `entry.txt` in `MAKEFUN_OUTPUT_DIR` (or `/output` by default).
